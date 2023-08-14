@@ -1,6 +1,6 @@
 
 <details open>
-<summary>[[Hardware]]</summary>
+<summary>   [[Hardware]]</summary>
 <br>
 
 1. [[RealSense d455]]
