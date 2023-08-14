@@ -1,4 +1,3 @@
-
 <details open>
 <summary>   [[Hardware]]</summary>
 <br>
