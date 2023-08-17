@@ -6,8 +6,13 @@
 * [Code Samples -- https://docs.luxonis.com/projects/api/en/latest/tutorials/code_samples/](https://docs.luxonis.com/projects/api/en/latest/tutorials/code_samples/)
 * [Experiments](https://github.com/luxonis/depthai-experiments)
 * [Calibration Documentation](https://docs.luxonis.com/en/latest/pages/calibration/)
-* [calibration Video](https://www.youtube.com/watch?v=nD0hy9164p8)
+* [calibration Video](https://www.youtube.com/watch?v=nD0hy9164p8) -- _useful, some terminal commands are illegible or old_
 </details>
+
+## TODO
+
+* running in ROS
+* launching multiple cameras in ROS
 
 ## Driver Installation
 ```bash
@@ -20,7 +25,9 @@ git submodule update --init --recursive
 ## Example
 ```bash
 # inside the depthai folder
-./depthai_demo.py
+python3 depthai_demo.py --help
+python3 depthai_demo.py -s [OTHER_OUTPUT_TYPES]
+      -s {nnInput,color,left,right,depth,depthRaw,disparity,disparityColor,rectifiedLeft,rectifiedRight}
 ```
 
 ## Calibration
@@ -44,3 +51,4 @@ python3 calibrate.py -s 2.35 -brd bw1098obc -db -ih
 <video src='' width=180/>
 
 [![Watch the video](http://i3.ytimg.com/vi/nD0hy9164p8/hqdefault.jpg)](https://www.youtube.com/watch?v=nD0hy9164p8)
+
