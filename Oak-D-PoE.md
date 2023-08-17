@@ -10,7 +10,6 @@
 </details>
 
 ## TODO
-
 * running in ROS
 * launching multiple cameras in ROS
 
