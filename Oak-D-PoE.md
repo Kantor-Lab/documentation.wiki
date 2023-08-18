@@ -10,6 +10,9 @@
 </details>
 
 ## TODO
+* Deploy Custom Models: (1) [RAFT-Stereo](https://github.com/princeton-vl/RAFT-Stereo) or (2) [CREStereo](https://github.com/megvii-research/CREStereo)
+  - [Depth-AI Guide](https://docs.luxonis.com/en/latest/pages/model_conversion/#converting-model-to-myriadx-blob)
+  - **very useful guide** for model conversion: [https://github.com/pcb9382/StereoAlgorithms](https://github.com/pcb9382/StereoAlgorithms)
 * running in ROS
 * launching multiple cameras in ROS
 
